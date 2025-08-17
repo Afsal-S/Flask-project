@@ -20,24 +20,24 @@ A simple CRUD API for managing books, built with Flask and SQLAlchemy.
 ### Installation
 
 1. Clone the repository:
-   ```bash
+   powershell
    git clone https://github.com/Afsal-S/Flask-project.git
    cd Flask-project/books/api/data
    ```
 
 2. Create and activate a virtual environment:
-   ```bash
+
    python -m venv venv
    venv\Scripts\activate
    ```
 
 3. Install dependencies:
-   ```bash
+
    pip install flask flask_sqlalchemy
    ```
 
 4. Initialize the database:
-   ```bash
+   
    python
    ```
    Then in the Python shell:
@@ -52,7 +52,7 @@ A simple CRUD API for managing books, built with Flask and SQLAlchemy.
 
 ### Running the API
 
-```bash
+powershell-
 python app.py
 ```
 
@@ -67,7 +67,7 @@ The API will be available at `http://127.0.0.1:5000`.
 
 ### Add a new book
 
-- **POST** `/books`
+`/books`
 - Body (JSON):
   ```json
   {
@@ -78,7 +78,7 @@ The API will be available at `http://127.0.0.1:5000`.
 
 ### Update a book
 
-- **PUT** `/books/<book_id>`
+ `/books/<book_id>`
 - Body (JSON):
   ```json
   {
@@ -88,8 +88,7 @@ The API will be available at `http://127.0.0.1:5000`.
   ```
 
 ### Delete a book
-
-- **DELETE** `/books/<book_id>`
+ `/books/<book_id>`
 
 ## Project Structure
 
@@ -101,8 +100,4 @@ books/api/data/
 ├── routes.py
 ├── config.py
 └── ...
-```
 
-## License
-
-This project is licensed under the MIT
